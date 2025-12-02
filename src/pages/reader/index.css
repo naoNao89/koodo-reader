@@ -250,3 +250,15 @@
 .reader-zoom-in-icon-container {
   font-size: 23px;
 }
+
+/* Fix: Enable touch clicks on reader buttons for touchscreen devices */
+.reader-setting-icon-container,
+.reader-zoom-in-icon-container,
+.previous-chapter-single-container,
+.next-chapter-single-container,
+.left-panel,
+.right-panel,
+.top-panel,
+.bottom-panel {
+  touch-action: manipulation;
+}
